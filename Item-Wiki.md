@@ -37,3 +37,5 @@
 | Stew (Beef) | kss_tushenka_beef | food | 30 | 15 |   |
 | Stew (Pork) | kss_tushenka_pork | food | 30 | 15 |   |
 | Vodka | kss_vodka | alcohol | 3 | 10 | -(round random 6) |
+
+###### exported from ArmA*
