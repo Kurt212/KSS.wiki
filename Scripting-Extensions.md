@@ -34,5 +34,5 @@ Two variables allow you to stop **HUNGER** or **THIRST** progress.
 | ------------- |:-------------:|:-------------:|
 | `KSS_fnc_Eat `| Adds given number to **HUNGER** level. It can't be `> 100` or `< 0`. | `[30] call KSS_fnc_Eat`    |
 | `KSS_fnc_Drink `| Adds given number to **THIRST** level. It can't be `> 100` or `< 0` | `[55] call KSS_fnc_Drink` |
-| `KSS_fnc_drinkAlcohol `| Adds given number to **ALCOHOL** level| `[3] call KSS_fnc_Drink`                         |
+| `KSS_fnc_drinkAlcohol `| Adds given number to **ALCOHOL** level| `[3] call KSS_fnc_drinkAlcohol `                         |
 
