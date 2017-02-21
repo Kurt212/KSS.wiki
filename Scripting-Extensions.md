@@ -28,7 +28,7 @@ Two variables allow you to stop **HUNGER** or **THIRST** progress.
 |`KSS_progress_hunger` | If is set to `false`, stops decreasing of **HUNGER**, until you respawn or it's set back to `true` | true |
 |`KSS_progress_thirst` | If is set to `false`, stops decreasing of **THIRST**, until you respawn or it's set back to `true` | true |
 
-#Useful funtions
+#Useful functions
 
 | Funtion name | Description   | Example |
 | ------------- |:-------------:|:-------------:|
