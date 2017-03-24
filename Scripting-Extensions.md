@@ -11,7 +11,7 @@ KSS uses two global variables to store delay between decreasing **THIRST** and *
 |`KSS_delay_hunger` | Strores the delay in seconds between decreasing **HUNGER** | 36 |
 |`KSS_delay_thirst`  | Strores the delay in seconds between decreasing **THIRST** | 36 |
 
-#Get Values
+# Get Values
 Also two variables are used to store information about current **THIRST** and **HUNGER** level.
 
 | Variable name | Description   | Default value |
