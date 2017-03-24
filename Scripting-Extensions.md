@@ -2,7 +2,7 @@ Let's say, you are creating **The Best Mission Ever Made**, you've decided to us
 
 Here I'm going to share all useful information on that.
 
-#Change delay
+# Change delay
 
 KSS uses two global variables to store delay between decreasing **THIRST** and **HUNGER** values.
 
@@ -20,7 +20,7 @@ Also two variables are used to store information about current **THIRST** and **
 |`KSS_thirst`   | Stores current **THIRST** level  | 0 - 100 |
 |`KSS_alcoholLevel` | Stores current **ALCOHOL** level | 0 - (infinity) |
 
-#Stop HUNGER or THIRST
+# Stop HUNGER or THIRST
 Two variables allow you to stop **HUNGER** or **THIRST** progress.
 
 | Variable name | Description   | Default value |
@@ -28,7 +28,7 @@ Two variables allow you to stop **HUNGER** or **THIRST** progress.
 |`KSS_progress_hunger` | If is set to `false`, stops decreasing of **HUNGER**, until you respawn or it's set back to `true` | true |
 |`KSS_progress_thirst` | If is set to `false`, stops decreasing of **THIRST**, until you respawn or it's set back to `true` | true |
 
-#Useful functions
+# Useful functions
 
 | Function name | Description   | Example |
 | ------------- |:-------------:|:-------------:|
