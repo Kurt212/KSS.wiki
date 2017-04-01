@@ -1,10 +1,10 @@
-#Types
+# Types
 1. **Food** - adds points only to **Hunger** 
 2. **Drink** - adds points only to **Thirst**
 3. **Both** - adds points both to **Thirst** and **Hunger** 
 4. **Alcohol** - adds points to **Alcohol**, and sometimes increases or decreases **Thirst**
 
-#Table
+# Table
 | Display Name | Class name | Type | Add | Duration in seconds | Add to Thirst |
 | ------------- |:-------------:|:-------------:|:-------------:|:-------------:| -----:|
 | Dark beer | kss_beer_dark | alcohol | 1 | 10 | 10 |
