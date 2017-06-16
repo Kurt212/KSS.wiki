@@ -1,6 +1,6 @@
 In fact, any item can be used like food or drink. Your items may be defined in other __*.pbo__ files. But there are two things needed:
 * Item is defined in classes __CfgWeapons__ or __CfgMagazines__ or __CfgAmmo__. 
-* The main item class contais subclass __KSS__.
+* The main item class contains subclass __KSS__.
 
 Good expample can be seen in [KSS's cfgWeapons file](https://github.com/Kurt212/KSS/blob/master/src/cfgWeapons.hpp).
 
