@@ -35,7 +35,7 @@ Now mod supports 4 types of KSS based items:
    | -------------  |:-------------:| -------------  |
    | type           | STRING        | Should be equal to **"alcohol"** |
    | delay          | NUMBER        | Defines how long will the usage take in **seconds** |
-   | add            | STRING        | Defines an **SQF** expression, that returns how many points the item adds both to **Alcohol level** |
+   | add            | STRING        | Defines an **SQF** expression, that returns how many points the item adds to **Alcohol level** |
    | duration       | STRING        | Defines an **SQF** expression, that returns the duration of Alcohol effect  |
    | addWater       | STRING        | Defines an **SQF** expression, that returns how many points the item adds to **Thirst**  |
 
