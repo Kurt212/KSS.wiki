@@ -3,6 +3,7 @@
 2. **Drink** - adds points only to **Thirst**
 3. **Both** - adds points both to **Thirst** and **Hunger** 
 4. **Alcohol** - adds points to **Alcohol**, and sometimes increases or decreases **Thirst**
+5. **Both2** adds different valued to **Thirst** and **Hunger**. 
 
 # Table
 | Display Name | Class name | Type | Add | Duration in seconds | Add to Thirst |
