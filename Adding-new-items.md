@@ -35,7 +35,7 @@ Now mod supports 4 types of KSS based items:
    | -------------  |:-------------:| -------------  |
    | type           | STRING        | Should be equal to **"both2"** |
    | delay          | NUMBER        | Defines how long will the usage take in **seconds** |
-   | add            | STRING        | Defines an **SQF** expression, that returns and array [**value to add to Hunger**, **value to add to Thirst**]  |
+   | add            | STRING        | Defines an **SQF** expression, that returns an array [**value to add to Hunger**, **value to add to Thirst**]  |
 
 * __Alcohol__ type
 
