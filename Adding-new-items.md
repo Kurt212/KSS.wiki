@@ -29,6 +29,14 @@ Now mod supports 4 types of KSS based items:
    | delay          | NUMBER        | Defines how long will the usage take in **seconds** |
    | add            | STRING        | Defines an **SQF** expression, that returns how many points the item adds both to **Hunger** and **Thirst**  |
 
+* __Both2__ type
+
+   | Field          | Type          | Description    |
+   | -------------  |:-------------:| -------------  |
+   | type           | STRING        | Should be equal to **"both2"** |
+   | delay          | NUMBER        | Defines how long will the usage take in **seconds** |
+   | add            | STRING        | Defines an **SQF** expression, that returns and array [**value to add to Hunger**, **value to add to Thirst**]  |
+
 * __Alcohol__ type
 
    | Field          | Type          | Description    |
